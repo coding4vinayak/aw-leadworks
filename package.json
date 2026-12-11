@@ -20,7 +20,7 @@
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "@sentry/nextjs": "^11.9.0",
+    "@sentry/nextjs": "^11.21.0",
     "axios": "^1.7.7",
     "bullmq": "^6.4.0",
     "cheerio": "^1.0.0",
